@@ -1,0 +1,22 @@
+{
+  "name": "maziwa-bora-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Maziwa Bora clickable prototypes: persona chooser, Android field app (grader, extension officer), dashboard (clerk, payments, executive).",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@fontsource/inter": "^5.0.0",
+    "@fontsource/plus-jakarta-sans": "^5.0.0",
+    "@fontsource/roboto": "^5.0.0",
+    "@fontsource/roboto-mono": "^5.0.0",
+    "@phosphor-icons/core": "^2.1.1",
+    "esbuild": "^0.24.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
